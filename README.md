@@ -1,5 +1,5 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
-### DATE: 04-12-2026
+### DATE: 06-12-2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 ## REQUIREMENTS:
